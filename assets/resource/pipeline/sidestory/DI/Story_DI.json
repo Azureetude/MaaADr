@@ -1,0 +1,786 @@
+{
+    "$__mpe_config_Story_DI": {
+        "$__mpe_code": {
+            "prefix": "",
+            "filePath": "E:\\VSCode\\MAAADr\\assets\\resource\\pipeline\\sidestory\\DI\\Story_DI.json",
+            "lastSyncTime": 1796458639200,
+            "isModifiedExternally": false,
+            "coordinateMode": "absolute-v1",
+            "isDeleted": false,
+            "savedViewport": {
+                "x": -76,
+                "y": 1079,
+                "zoom": 0.8
+            },
+            "filename": "Story_DI",
+            "version": "v2.1.3"
+        }
+    },
+    "DI_1_EX": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    166,
+                    422,
+                    138,
+                    48
+                ],
+                "expected": [
+                    "烏布西多尼曜城"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "$__mpe_code": {
+            "position": {
+                "x": -182,
+                "y": -637
+            }
+        }
+    },
+    "DI_BACK_HOME": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "basic/backhome.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    137,
+                    45,
+                    1,
+                    1
+                ]
+            }
+        },
+        "next": [
+            "DI_END"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 3251,
+                "y": 933
+            }
+        }
+    },
+    "DI_COIN": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    949,
+                    322,
+                    173,
+                    49
+                ],
+                "expected": [
+                    "烏布西多尼曜駐紮地"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1011,
+                    249,
+                    41,
+                    43
+                ]
+            }
+        },
+        "post_wait_freezes": 1000,
+        "next": [
+            "DI_COIN_UP"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 350,
+                "y": -1443
+            }
+        }
+    },
+    "DI_COIN_1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    792,
+                    290,
+                    76,
+                    27
+                ],
+                "expected": [
+                    "DI-25"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    689,
+                    298,
+                    523,
+                    92
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "DI_EX_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1232,
+                "y": -1443
+            }
+        }
+    },
+    "DI_COIN_UP": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    644,
+                    81,
+                    184,
+                    615
+                ],
+                "template": [
+                    "basic/story_logo.png",
+                    "basic/battle_logo.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    944,
+                    221,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        950,
+                        586,
+                        1,
+                        1
+                    ]
+                ]
+            }
+        },
+        "repeat": 3,
+        "next": [
+            "DI_COIN_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 769,
+                "y": -1454
+            }
+        }
+    },
+    "DI_END": {
+        "action": {
+            "type": "StopTask"
+        },
+        "$__mpe_code": {
+            "position": {
+                "x": 3666,
+                "y": 983
+            }
+        }
+    },
+    "DI_ERROR": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    378,
+                    124,
+                    530,
+                    481
+                ],
+                "template": [
+                    "basic/ERROR.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    640,
+                    522,
+                    1,
+                    1
+                ]
+            }
+        },
+        "focus": {
+            "Node.Action.Succeeded": "<span style=\"color:crimson;\">体力不足</span>"
+        },
+        "next": [
+            "DI_ERROR",
+            "SanityCurrent_1_DI"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2012,
+                "y": 902
+            }
+        }
+    },
+    "DI_EXP": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    943,
+                    316,
+                    181,
+                    54
+                ],
+                "expected": [
+                    "烏布西多尼曜駐紮地"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1011,
+                    255,
+                    46,
+                    33
+                ]
+            }
+        },
+        "post_wait_freezes": 1000,
+        "next": [
+            "DI_EXP_DOWN"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 350,
+                "y": -1022
+            }
+        }
+    },
+    "DI_EXP_1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    645,
+                    144,
+                    617,
+                    319
+                ],
+                "template": [
+                    "EXimage/OldSS/DI/DI-22.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "post_delay": 1000,
+        "next": [
+            "DI_EX_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1237,
+                "y": -1032
+            }
+        }
+    },
+    "DI_EXP_DOWN": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    644,
+                    81,
+                    184,
+                    615
+                ],
+                "template": [
+                    "basic/story_logo.png",
+                    "basic/battle_logo.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    973,
+                    510,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        998,
+                        310,
+                        1,
+                        1
+                    ]
+                ]
+            }
+        },
+        "repeat": 1,
+        "post_wait_freezes": 1000,
+        "next": [
+            "DI_EXP_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 769,
+                "y": -1046
+            }
+        }
+    },
+    "DI_EX_1": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "basic/SKIP_START.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    326,
+                    630,
+                    1,
+                    1
+                ]
+            }
+        },
+        "timeout": -1,
+        "next": [
+            "DI_EX_2",
+            "DI_ERROR"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1690,
+                "y": -146
+            }
+        }
+    },
+    "DI_EX_2": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    1043,
+                    352,
+                    236,
+                    357
+                ],
+                "template": [
+                    "basic/battle_blue.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "DI_EX_3"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2095,
+                "y": -691
+            }
+        }
+    },
+    "DI_EX_3": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "basic/3star.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "action": {
+            "type": "Click"
+        },
+        "timeout": 5000,
+        "focus": {
+            "Node.Recognition.Succeeded": "<span style=\"color:green;\">战斗执行成功</span>"
+        },
+        "next": [
+            "[JumpBack]DI_1_EX"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2630,
+                "y": -1392
+            }
+        }
+    },
+    "DI_GIFT": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    943,
+                    320,
+                    179,
+                    49
+                ],
+                "expected": [
+                    "烏布西多尼曜駐紮地"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    1013,
+                    252,
+                    46,
+                    40
+                ]
+            }
+        },
+        "post_wait_freezes": 1000,
+        "next": [
+            "DI_GIFT_UP"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 350,
+                "y": -610
+            }
+        }
+    },
+    "DI_GIFT_1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    789,
+                    577,
+                    76,
+                    30
+                ],
+                "expected": [
+                    "DI-23"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    697,
+                    588,
+                    503,
+                    81
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "DI_EX_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1232,
+                "y": -627
+            }
+        }
+    },
+    "DI_GIFT_UP": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    644,
+                    81,
+                    184,
+                    615
+                ],
+                "template": [
+                    "basic/story_logo.png",
+                    "basic/battle_logo.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    944,
+                    221,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        950,
+                        586,
+                        1,
+                        1
+                    ]
+                ]
+            }
+        },
+        "repeat": 3,
+        "next": [
+            "DI_GIFT_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 769,
+                "y": -637
+            }
+        }
+    },
+    "DI_SKILL": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    710,
+                    322,
+                    119,
+                    44
+                ],
+                "expected": [
+                    "諾亞的遺址"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    743,
+                    249,
+                    48,
+                    46
+                ]
+            }
+        },
+        "post_wait_freezes": 1000,
+        "next": [
+            "DI_SKILL_UP"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 350,
+                "y": -163
+            }
+        }
+    },
+    "DI_SKILL_UP": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    644,
+                    81,
+                    184,
+                    615
+                ],
+                "template": [
+                    "basic/story_logo.png",
+                    "basic/battle_logo.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    944,
+                    221,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        950,
+                        586,
+                        1,
+                        1
+                    ]
+                ]
+            }
+        },
+        "repeat": 3,
+        "next": [
+            "MB_SKILL_1_副本1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 769,
+                "y": -146
+            }
+        }
+    },
+    "MB_SKILL_1_副本1": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    797,
+                    435,
+                    59,
+                    27
+                ],
+                "expected": [
+                    "DI-11"
+                ]
+            }
+        },
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    705,
+                    444,
+                    495,
+                    89
+                ]
+            }
+        },
+        "post_delay": 1000,
+        "next": [
+            "DI_EX_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 1221,
+                "y": -168
+            }
+        }
+    },
+    "SanityCurrent_1_DI": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "template": [
+                    "basic/体力.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "pre_delay": 1000,
+        "next": [
+            "SanityCurrent_2_DI"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2333,
+                "y": 902
+            }
+        }
+    },
+    "SanityCurrent_2_DI": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    883,
+                    30,
+                    107,
+                    31
+                ],
+                "expected": [
+                    ""
+                ]
+            }
+        },
+        "action": {
+            "type": "Custom",
+            "param": {
+                "custom_action": "ReportSanityFullTime",
+                "custom_action_param": {
+                    "display_node": "SanityCurrent_3_DI"
+                }
+            }
+        },
+        "next": [
+            "SanityCurrent_3_DI"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2627,
+                "y": 922
+            }
+        }
+    },
+    "SanityCurrent_3_DI": {
+        "focus": {
+            "Node.Action.Succeeded": "体力回满时间计算中…"
+        },
+        "next": [
+            "DI_BACK_HOME"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 2921,
+                "y": 922
+            }
+        }
+    },
+    "find_DI_EX": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    932,
+                    78,
+                    338,
+                    527
+                ],
+                "template": [
+                    "EXimage/OldSS/DI/DI_BANNER_HOMEPAGE.png"
+                ],
+                "green_mask": true
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click"
+        },
+        "next": [
+            "DI_1_EX"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": -768,
+                "y": -662
+            }
+        }
+    }
+}
