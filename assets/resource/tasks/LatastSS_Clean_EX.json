@@ -49,6 +49,14 @@
                     }
                 },
                 {
+                    "name": "梦境入侵者(Clean)",
+                    "pipeline_override": {
+                        "TaskStart_LatastSSCleanEX": {
+                            "next": "TaskStart_Old_DI_Clean"
+                        }
+                    }
+                },
+                {
                     "name": "魔法训练营(Clean)",
                     "pipeline_override": {
                         "TaskStart_LatastSSCleanEX": {

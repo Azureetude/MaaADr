@@ -72,6 +72,17 @@
                             "next": "find_SW_EX" // 控制跳转到对应活动地图
                         }
                     }
+                },
+                {
+                    "name": "梦境入侵者(DI)",
+                    "option": [ // 嵌套的子选项
+                        "关卡_DI(EX)"
+                    ],
+                    "pipeline_override": {
+                        "findmap": {
+                            "next": "find_DI_EX" // 控制跳转到对应活动地图
+                        }
+                    }
                 }
                 //    {
                 //        "name": "监狱迷宫瓦尔拉哈(EX)",
@@ -113,7 +124,7 @@
             "type": "select",
             "cases": [
                 {
-                    "name": "SW_5(经验书)",
+                    "name": "SW_20(经验书)",
                     "pipeline_override": {
                         "SW_1_EX": {
                             "next": "SW_EXP"
@@ -121,7 +132,7 @@
                     }
                 },
                 {
-                    "name": "SW_13(技能书)",
+                    "name": "SW_19(技能书)",
                     "pipeline_override": {
                         "SW_1_EX": {
                             "next": "SW_SKILL"
@@ -178,6 +189,43 @@
                     "pipeline_override": {
                         "DF_1_EX": {
                             "next": "DF_5_EX_1"
+                        }
+                    }
+                }
+            ]
+        },
+        "关卡_DI(EX)": {
+            "type": "select",
+            "cases": [
+                {
+                    "name": "DI_11(技能书)",
+                    "pipeline_override": {
+                        "DI_1_EX": {
+                            "next": "DI_SKILL"
+                        }
+                    }
+                },
+                {
+                    "name": "DI_25(龙币)",
+                    "pipeline_override": {
+                        "DI_1_EX": {
+                            "next": "DI_COIN"
+                        }
+                    }
+                },
+                {
+                    "name": "DI_23(礼物盒)",
+                    "pipeline_override": {
+                        "DI_1_EX": {
+                            "next": "DI_GIFT"
+                        }
+                    }
+                },
+                {
+                    "name": "DI_22(经验书)",
+                    "pipeline_override": {
+                        "DI_1_EX": {
+                            "next": "DI_EXP"
                         }
                     }
                 }
