@@ -2,65 +2,18 @@
     "$__mpe_config_Story_SW": {
         "$__mpe_code": {
             "prefix": "",
-            "filePath": "E:\\VSCode\\MAAADr\\assets\\resource\\pipeline\\sidestory\\SW\\Story_SW.json",
-            "lastSyncTime": 1795842496396,
-            "isModifiedExternally": false,
             "coordinateMode": "absolute-v1",
+            "lastSyncTime": 1797761271952,
+            "isModifiedExternally": false,
             "isDeleted": false,
+            "filePath": "E:\\VSCode\\MAAADr\\assets\\resource\\pipeline\\sidestory\\SW\\Story_SW.json",
             "savedViewport": {
-                "x": 438,
-                "y": 728,
-                "zoom": 0.53
+                "x": 234,
+                "y": 719,
+                "zoom": 0.29
             },
             "filename": "Story_SW",
             "version": "v2.1.3"
-        }
-    },
-    "MB_SKILL_DOWN_副本1": {
-        "recognition": {
-            "type": "TemplateMatch",
-            "param": {
-                "roi": [
-                    644,
-                    81,
-                    184,
-                    615
-                ],
-                "template": [
-                    "basic/story_logo.png",
-                    "basic/battle_logo.png"
-                ]
-            }
-        },
-        "action": {
-            "type": "Swipe",
-            "param": {
-                "begin": [
-                    973,
-                    510,
-                    1,
-                    1
-                ],
-                "end": [
-                    [
-                        998,
-                        310,
-                        1,
-                        1
-                    ]
-                ]
-            }
-        },
-        "repeat": 6,
-        "post_wait_freezes": 1000,
-        "next": [
-            "SW_GIFT_1"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 769,
-                "y": -506
-            }
         }
     },
     "SW_1_EX": {
@@ -172,13 +125,13 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    301,
-                    387,
-                    122,
-                    43
+                    735,
+                    384,
+                    208,
+                    51
                 ],
                 "expected": [
-                    "禮物存放區"
+                    "被翻得一團亂的更衣室"
                 ]
             }
         },
@@ -187,10 +140,10 @@
             "type": "Click",
             "param": {
                 "target": [
-                    347,
-                    306,
-                    35,
-                    48
+                    807,
+                    298,
+                    49,
+                    49
                 ]
             }
         },
@@ -211,13 +164,13 @@
             "type": "OCR",
             "param": {
                 "roi": [
-                    799,
-                    436,
+                    797,
+                    435,
                     75,
-                    25
+                    27
                 ],
                 "expected": [
-                    "SW-20"
+                    "SW-34"
                 ]
             }
         },
@@ -379,57 +332,18 @@
             }
         }
     },
-    "SW_GIFT": {
-        "recognition": {
-            "type": "OCR",
-            "param": {
-                "roi": [
-                    315,
-                    389,
-                    105,
-                    41
-                ],
-                "expected": [
-                    "禮物存放區"
-                ]
-            }
-        },
-        "pre_wait_freezes": 500,
-        "action": {
-            "type": "Click",
-            "param": {
-                "target": [
-                    339,
-                    304,
-                    33,
-                    38
-                ]
-            }
-        },
-        "post_wait_freezes": 1000,
-        "next": [
-            "MB_SKILL_DOWN_副本1",
-            "SW_GIFT"
-        ],
-        "$__mpe_code": {
-            "position": {
-                "x": 350,
-                "y": -485
-            }
-        }
-    },
     "SW_GIFT_1": {
         "recognition": {
             "type": "OCR",
             "param": {
                 "roi": [
-                    787,
-                    382,
-                    90,
-                    30
+                    792,
+                    580,
+                    79,
+                    25
                 ],
                 "expected": [
-                    "SW-10"
+                    "SW-33"
                 ]
             }
         },
@@ -437,10 +351,10 @@
             "type": "Click",
             "param": {
                 "target": [
-                    691,
-                    385,
-                    517,
-                    100
+                    700,
+                    588,
+                    501,
+                    79
                 ]
             }
         },
@@ -675,6 +589,91 @@
             "position": {
                 "x": -768,
                 "y": -662
+            }
+        }
+    },
+    "SW_GIFT_UP": {
+        "recognition": {
+            "type": "TemplateMatch",
+            "param": {
+                "roi": [
+                    644,
+                    81,
+                    184,
+                    615
+                ],
+                "template": [
+                    "basic/story_logo.png",
+                    "basic/battle_logo.png"
+                ]
+            }
+        },
+        "action": {
+            "type": "Swipe",
+            "param": {
+                "begin": [
+                    944,
+                    221,
+                    1,
+                    1
+                ],
+                "end": [
+                    [
+                        950,
+                        586,
+                        1,
+                        1
+                    ]
+                ]
+            }
+        },
+        "repeat": 3,
+        "next": [
+            "SW_GIFT_1"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 769,
+                "y": -507
+            }
+        }
+    },
+    "SW_GIFT": {
+        "recognition": {
+            "type": "OCR",
+            "param": {
+                "roi": [
+                    735,
+                    384,
+                    208,
+                    51
+                ],
+                "expected": [
+                    "被翻得一團亂的更衣室"
+                ]
+            }
+        },
+        "pre_wait_freezes": 500,
+        "action": {
+            "type": "Click",
+            "param": {
+                "target": [
+                    807,
+                    298,
+                    49,
+                    49
+                ]
+            }
+        },
+        "post_wait_freezes": 1000,
+        "next": [
+            "SW_GIFT",
+            "SW_GIFT_UP"
+        ],
+        "$__mpe_code": {
+            "position": {
+                "x": 365,
+                "y": -451
             }
         }
     }

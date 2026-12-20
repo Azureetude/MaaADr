@@ -51,17 +51,17 @@
                 //         }
                 //     }
                 // },
-                {
-                    "name": "魔法训练营(MB)",
-                    "option": [ // 嵌套的子选项
-                        "关卡_MB(EX)"
-                    ],
-                    "pipeline_override": {
-                        "findmap": {
-                            "next": "find_MB_EX" // 控制跳转到对应活动地图
-                        }
-                    }
-                },
+                // {
+                //     "name": "魔法训练营(MB)",
+                //     "option": [ // 嵌套的子选项
+                //         "关卡_MB(EX)"
+                //     ],
+                //     "pipeline_override": {
+                //         "findmap": {
+                //             "next": "find_MB_EX" // 控制跳转到对应活动地图
+                //         }
+                //     }
+                // },
                 {
                     "name": "性夜的仓库管理员(SW)",
                     "option": [ // 嵌套的子选项
@@ -124,7 +124,7 @@
             "type": "select",
             "cases": [
                 {
-                    "name": "SW_20(经验书)",
+                    "name": "SW_34(经验书)",
                     "pipeline_override": {
                         "SW_1_EX": {
                             "next": "SW_EXP"
@@ -148,7 +148,7 @@
                 //     }
                 // },
                 {
-                    "name": "SW_10(礼物盒)",
+                    "name": "SW_33(礼物盒)",
                     "pipeline_override": {
                         "SW_1_EX": {
                             "next": "SW_GIFT"
